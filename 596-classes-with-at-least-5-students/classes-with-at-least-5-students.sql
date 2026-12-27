@@ -1,5 +1,5 @@
 # Write your MySQL query statement below
 SELECT class
-FROM Courses c
+FROM Courses
 GROUP BY class
-HAVING COUNT(*) > 4;
+HAVING COUNT(*) >= 5;
