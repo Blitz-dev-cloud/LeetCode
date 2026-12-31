@@ -8,7 +8,7 @@ public:
             conn[edge[0]]++;
             conn[edge[1]]++;
             // cout << edge[0] << " " << edge[1] << " ";
-            cout << edge[0] << "->" << conn[edge[0]] << " " << edge[1] << "->" << conn[edge[1]] << " ";
+            // cout << edge[0] << "->" << conn[edge[0]] << " " << edge[1] << "->" << conn[edge[1]] << " ";
         }
 
         pair ans = {conn[1], 1};
