@@ -7,7 +7,7 @@ public:
         int l = 1;
         int r = n;
 
-        int ans = INT_MAX;
+        int ans = -1;
 
         while(l <= r) {
             int mid = l + (r - l) / 2;
